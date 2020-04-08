@@ -1,4 +1,5 @@
 Foxit Reader has always been one of the top and much-touted desktop PDF readers. After trying several PDF readers like Adobe Acrobat Reader, Sumatra PDF, Nitro Reader, and even the browser’s PDF viewers, I settled for Foxit PDF reader. Since it is smaller, quicker, and less invasive than others, yet has a lot more useful options and features.
+
 [Foxit PhantomPDF Business](https://www.foxitsoftware.com/pdf-editor/) also opens up a host of other fantastic options for you. Particularly when you have to utilize it for business purposes and freelancing, it offers great value at an economical price. Foxit allows you to pay a small fee per month or a one-time license payment. It has a user-friendly interface and a considerable array of advanced features, increased security for sensitive documents, and it not only lets you edit the PDF but create one as well, which obviates the hassle of exporting PDF to a word processor and then editing it. Although it takes a lot of space on your hard drive, it’s still worthwhile. 
 Have a look at what new and exciting things you could do on a PhantomPDF Editor.
 
