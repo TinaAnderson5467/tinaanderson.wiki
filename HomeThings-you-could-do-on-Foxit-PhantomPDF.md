@@ -19,7 +19,7 @@ Going online in order to convert, split or merge a PDF, while trying to find one
 While objects and images are a sine qua non for a compelling and interactive business proposal or presentation, PhantomPDF takes you to a whole different level by embedding videos in your PDF presentation.
 
 **6.	Connect with Everything and Everyone**
-PhantomPDF has a powerful integration feature that supports cloud-based applications like Evernote, Drive, OneDrive, and Dropbox, as well as platforms like SharePoint and other Content Management Systems, in order to allow you to seamlessly collaborate with your team, employees, or client on different platforms. So you’ll only require [internet connectivity](https://www.buytvinternetphone.com/frontier/internet/) and your smartphone to access your documents anywhere, anytime. 
+PhantomPDF has a powerful integration feature that supports cloud-based applications like Evernote, Drive, OneDrive, and Dropbox, as well as platforms like SharePoint and other Content Management Systems, in order to allow you to seamlessly collaborate with your team, employees, or client on different platforms. So you’ll only require [internet connectivity](https://www.buytvinternetphone.com/) and your smartphone to access your documents anywhere, anytime. 
 
 **7.	Secure Your Documents**
 Apart from password protection, Foxit lets you encrypt your document with certificate protection in Phantom. With certificate protection, you can also specify different levels of permission for each person e.g. one person can edit text, whereas another can only add comments. The security features let you grant and revoke access to your document, as well as track views and external activity. 
